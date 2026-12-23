@@ -1,0 +1,30 @@
+body{
+    background-color: #ffffff;
+}
+.picture{
+    width: 200px;
+    height: auto;
+    padding-left: 300px;
+    margin: auto;
+    border-radius: 50%;
+}
+.h1{
+    text-align: center;
+}
+
+.label{
+    text-align: left ;
+    font-size: 20px;
+    padding-left: 20px;
+}
+
+.Mys{
+    text-align: left;
+    font-size: 35px;
+    padding-left: 300px;
+}
+.activity{
+    text-align: left;
+    font-size: 20px;
+    padding-left: 300px;
+}
